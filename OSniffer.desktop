@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OSniffer
+GenericName=Defensive Packet Capture
+Comment=Defensive packet capture and network telemetry monitor (DNS/HTTP/TLS/SSH/ARP)
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OSniffer; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=ONet;
+Keywords=OSniffer;owlsec;sniffer;pcap;telemetry;network;;
+StartupNotify=true
