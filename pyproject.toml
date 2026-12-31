@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "osniffer"
-version = "1.0"
+version = "2.0.0"
 description = "Defensive network monitor (metadata only) — scapy-based telemetry for DNS, HTTP, HTTPS/TLS, SSH, FTP, SMTP, DHCP, ARP, ICMP, mDNS, NBNS and SSDP with scan detection, GeoIP, anomaly detection, per-host sessions, a SQLite session store, a live HTML dashboard and encrypted exports; never extracts credentials or payload content"
 readme = "README.md"
 requires-python = ">=3.8"

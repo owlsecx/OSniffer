@@ -3,7 +3,7 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-VERSION   = "1.0"
+VERSION   = "2.0.0"
 CODENAME  = "OwlEye"
 APP_NAME  = "OSniffer"
 DEVELOPER = "khaled.s.haddad"

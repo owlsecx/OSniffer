@@ -5,7 +5,7 @@
 # store, a live HTML dashboard and encrypted exports. Never extracts
 # credentials or payload content — metadata and defensive telemetry only.
 
-__version__ = "1.0"
+__version__ = "2.0.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-2.0"
