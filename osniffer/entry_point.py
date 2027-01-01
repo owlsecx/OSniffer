@@ -17,8 +17,11 @@ from .colours import C, cprint
 from .ui import ok
 
 def main() -> None:
-    BASE_DIR.mkdir(parents=True, exist_ok=True)
-    EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+    try:
+        BASE_DIR.mkdir(parents=True, exist_ok=True)
+        EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        pass
 
     import argparse
     parser = build_parser()
